@@ -1,0 +1,43 @@
+{
+  "time": "2026-12-29T11:37:09.021Z",
+  "unit": "ms",
+  "iterations": 1000,
+  "warmup": 1,
+  "scope": "Detached message metadata rendering, synthetic data, headless Edge",
+  "desktop": {
+    "before": [
+      40.1,
+      43.7,
+      45.5,
+      38.8,
+      46.8
+    ],
+    "after": [
+      4.7,
+      5.2,
+      4,
+      4.5,
+      4.6
+    ],
+    "beforeMedian": 43.7,
+    "afterMedian": 4.6
+  },
+  "mobileViewport": {
+    "before": [
+      44.5,
+      47.9,
+      53,
+      53,
+      33.2
+    ],
+    "after": [
+      5,
+      5,
+      4.4,
+      4.2,
+      4.9
+    ],
+    "beforeMedian": 47.9,
+    "afterMedian": 4.9
+  }
+}
